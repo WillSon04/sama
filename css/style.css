@@ -1,0 +1,996 @@
+.header {
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.header .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    gap: 200px;
+}
+
+.header .logo img {
+    width: 150px;
+}
+
+.header .menu {
+    display: flex;
+    align-items: center;
+}
+
+.header .menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    color: #333;
+    cursor: pointer;
+}
+
+.header .menu a i {
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+
+.btn-quote {
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    color: white !important;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 200;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.carousel .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.carousel {
+    position: relative;
+    height: 600px;
+}
+
+.carousel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('/hinh/Samar/bg16.png') no-repeat center/cover;
+
+    transform: rotate(180deg);
+    transform-origin: center;
+    z-index: -1;
+}
+
+.carousel .content {
+    margin-left: 300px;
+
+}
+
+.carousel .content h1 {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(246, 114, 155);
+}
+
+.carousel .content h2 {
+    font-size: 70px;
+    font-weight: bold;
+    color: black;
+    margin-top: 0%;
+    margin-bottom: 10px;
+}
+
+
+.carousel .content p {
+    font-size: 16px;
+    font-weight: 200;
+    color: gray;
+    max-width: 450px;
+}
+
+
+.carousel .carousel-img img {
+    max-width: 100%;
+    position: relative;
+    left: -300px;
+    top: -10px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.feature-item p {
+    margin: 0;
+    margin-left: 10px;
+    font-size: 16px;
+    color: #555;
+}
+
+.feature-item i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    border-radius: 50%;
+    font-size: 16px;
+    color: white;
+
+}
+
+
+
+.services .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding: 80px 0;
+    background: url(/hinh/Samar/bg2.png) no-repeat center/cover;
+
+}
+
+.services .title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #f577b1;
+    margin-bottom: -20px;
+}
+
+.services .title-2 {
+    font-size: 50px;
+    font-weight: bold;
+    color: black
+}
+
+.services .flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    max-width: 1140px;
+}
+
+.services .flex-item {
+    flex-basis: calc((100% - 30px) / 3);
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.services .flex-item .pic img {
+    max-width: 100%;
+    height: 200px;
+    display: block;
+    margin: 0 auto 20px auto;
+
+}
+
+.services .flex-item .content h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: center;
+
+}
+
+.services .flex-item .content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.about_us .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 100px 0;
+    background: url(/hinh/Samar/bg15.png) no-repeat center/cover;
+}
+
+.about_us .about_img {
+    flex-basis: 45%;
+}
+
+.about_us .about_img img {
+
+    width: 90%;
+    height: auto;
+    display: block;
+    border-radius: 50px;
+    padding-left: 100px;
+}
+
+.about_us .about_content {
+    flex-basis: 50%;
+}
+
+.about_us .title {
+
+    color: rgb(246, 136, 186);
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: -100px;
+}
+
+.about_us .title-2 {
+    font-size: 50px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-top: -10px;
+}
+
+.about_us p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+
+    max-width: 450px;
+}
+
+.feature-item p {
+    margin: 0;
+    margin-left: 10px;
+}
+
+.about_us .about_content .btn-quote {
+    display: inline-block;
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    color: white !important;
+    padding: 15px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 200;
+    margin-top: 15px;
+}
+
+.number {
+
+    color: white;
+    text-align: center;
+}
+
+.number .container p {
+    font-size: 20px;
+    font-weight: 300;
+    margin-top: -30px;
+    color: black;
+}
+
+.number .container {
+    padding: 100px 0;
+    max-width: 1140px;
+    margin: 0 auto;
+    background: url(/hinh/Samar/bg14.png);
+}
+
+.number .d-flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.number .flex-item {
+
+    text-align: center;
+}
+
+.number .content h1 {
+    font-size: 50px;
+    font-weight: 700;
+    color: rgb(245, 95, 141);
+    margin-top: 10px;
+}
+
+
+.number .number-icon {
+
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px auto;
+}
+
+.number .number-icon i {
+    font-size: 35px;
+    color: white;
+    opacity: 0.9;
+}
+
+.features {
+    background: url(/hinh/Samar/bg2.png) no-repeat center/cover;
+}
+
+.features .container {
+    display: flex;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 100px 0;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.features-content {
+    flex-basis: 50%;
+}
+
+.features-img {
+    flex-basis: 50%;
+    text-align: right;
+}
+
+.features-img img {
+    max-width: 90%;
+    height: auto;
+    transform: translateY(100px);
+    opacity: 1;
+    animation: rubberBand 2s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rubberBand {
+    0% {
+        transform: scale3d(1, 1, 1);
+    }
+
+    30% {
+        transform: scale3d(1.25, 0.75, 1);
+    }
+
+    40% {
+        transform: scale3d(0.75, 1.25, 1);
+    }
+
+    50% {
+        transform: scale3d(1.15, 0.85, 1);
+    }
+
+    65% {
+        transform: scale3d(0.95, 1.05, 1);
+    }
+
+    75% {
+        transform: scale3d(1.05, 0.95, 1);
+    }
+
+    100% {
+        transform: scale3d(1, 1, 1);
+    }
+}
+
+
+.features-content .title {
+    color: rgb(246, 114, 155);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.features-content .title-2 {
+    font-size: 45px;
+    font-weight: bold;
+    color: #333333;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.feature-item-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+
+    background-color: white;
+    border: 1px solid #ededed;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.5s ease;
+}
+
+.feature-item-box .icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+
+    border: 4px solid transparent;
+    background-image: linear-gradient(white, white), linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s ease;
+}
+
+.feature-item-box .icon-box i {
+    font-size: 24px;
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.5s ease;
+}
+
+.feature-item-box .text-content h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333333;
+    margin: 0 0 5px 0;
+    transition: color 0.5s ease;
+}
+
+.feature-item-box .text-content p {
+    font-size: 15px;
+    color: #555555;
+    margin: 0;
+    line-height: 1.6;
+    transition: color 0.5s ease;
+}
+
+
+.feature-item-box-offset {
+    transform: translateX(80px);
+}
+
+
+
+.feature-item-box:hover {
+    background-image: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    border-color: transparent;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(246, 114, 155, 0.3);
+}
+
+.feature-item-box-offset:hover {
+    transform: translateX(80px);
+    box-shadow: 0 15px 40px rgba(246, 114, 155, 0.3);
+}
+
+
+.feature-item-box:hover .text-content h3,
+.feature-item-box:hover .text-content p {
+    color: white;
+}
+
+.feature-item-box:hover .icon-box {
+    background-image: none;
+    background-color: white;
+    border: none;
+}
+
+.feature-item-box:hover .icon-box i {
+    background: none;
+    color: rgb(246, 114, 155);
+    -webkit-text-fill-color: unset;
+}
+
+
+.portfolio {
+    text-align: center;
+    background-color: #fff;
+}
+
+.portfolio .container {
+    background: url(/hinh/Samar/bg2.png);
+}
+
+.portfolio .title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: rgb(245, 106, 151);
+}
+
+.portfolio .title-2 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.portfolio .grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.portfolio .item {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.portfolio .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portfolio .item:hover img {
+    transform: scale(1.05);
+}
+
+
+.item-1 {
+    grid-column: 1/ span 2;
+}
+
+.item-5 {
+    grid-column: 1/ span 2;
+}
+
+.item-6 {
+    grid-column: 3;
+    grid-row: 2 / span 2;
+}
+
+.portfolio .item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.portfolio .portfolio-box {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.portfolio .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: all 0.5s ease;
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(245, 106, 151, 0.8) 0%, rgba(245, 106, 151, 0.4) 100%);
+    border-radius: 15px;
+    opacity: 0;
+    transition: all 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.portfolio .item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+
+
+.plus-icon {
+    align-self: flex-end;
+}
+
+.plus-icon i {
+    color: white;
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+.portfolio .item:hover .plus-icon i {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.portfolio-info {
+    text-align: left;
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+.portfolio-info h3 {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.portfolio-info p {
+    color: white;
+    font-size: 15px;
+    margin: 0;
+}
+
+.portfolio .item:hover .portfolio-info {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.our-blog {
+    margin-top: 5%;
+    position: relative;
+    overflow: hidden;
+    background: url(/hinh/Samar/bg16.png) no-repeat center/cover;
+}
+
+.our-blog .title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: rgb(245, 106, 151);
+    text-align: center;
+}
+.our-blog .title-2{
+    font-size: 50px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+.our-blog .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.blog-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.blog-container {
+    display: flex;
+    gap: 30px;
+}
+
+.blog-post {
+    flex: 1;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.post-thumb {
+    position: relative;
+    overflow: hidden;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.post-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+
+
+.post-date {
+    position: absolute;
+    bottom: 218px;
+    left: 20%;
+    transform: translateX(-50%);
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    color: white;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(245, 106, 151, 0.5);
+    z-index: 1;
+}
+
+.post-content {
+    padding: 20px 20px 20px;
+    background-color: rgb(254, 239, 243);
+}
+
+.post-content h3 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: color 0.3s ease;
+
+}
+
+
+
+
+.post-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #ededed;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.post-footer .author {
+    color: rgb(246, 114, 155);
+}
+
+.post-footer span i {
+    color: rgb(246, 114, 155);
+    margin-right: 5px;
+}
+
+.subscribe-area {
+    padding: 100px 0;
+    background-color: #fff; 
+}
+
+.subscribe-area .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-top: -50px;
+}
+
+.subscribe-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 70px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    background-color: white; 
+    position: relative;
+    z-index: 1;
+    background-image: url('/hinh/Samar/pattern3.png'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.subscribe-content h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+
+.subscribe-form {
+    flex-basis: 45%; 
+}
+
+.subscribe-form form {
+    display: flex;
+    position: relative;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.subscribe-form input[type="email"] {
+    flex-grow: 1; 
+    padding: 20px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+}
+
+.subscribe-form input::placeholder {
+    color: #999;
+}
+
+.subscribe-form button[type="submit"] {
+    border: none;
+    cursor: pointer;
+    
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin: 5px; 
+    
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.subscribe-form button[type="submit"]:hover {
+    opacity: 0.9;
+    transform: scale(0.98);
+}
+
+.main-footer {
+    background-color: #333;
+    color: #c9c9c9;
+    padding-top: 100px;
+}
+
+.main-footer .container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.footer-widgets {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+    gap: 30px; 
+}
+
+.widget {
+    flex-basis: 22%; 
+}
+
+.widget-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.widget-title::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 30px; 
+    height: 3px;
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+}
+
+
+.footer-logo img {
+    width: 150px;
+    margin-bottom: 30px;
+}
+
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-info li {
+    font-size: 15px;
+    margin-bottom: 25px; 
+    line-height: 1.5;
+    display: flex; 
+    align-items: flex-start; 
+}
+
+.contact-info li i {
+    width: 40px;
+    height: 40px; 
+    line-height: 40px; 
+    text-align: center;
+    border-radius: 50%;
+    
+    background: linear-gradient(to right, #ff758c 0%, #ff9347 100%);
+    color: white;
+    font-size: 18px; 
+    
+    margin-right: 15px; 
+    flex-shrink: 0; 
+}
+
+.contact-info li div {
+    margin-top: 0;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links li a {
+    color: #c9c9c9;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links li a:hover {
+    color:  rgb(246, 114, 155);
+}
+
+.footer-links li i {
+    font-size: 10px;
+    margin-right: 10px;
+    color:  rgb(246, 114, 155);
+}
+
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.copyright-highlight {
+    color: white;
+    font-weight: bold;
+}
+
+.social-links a {
+    color: white;
+    font-size: 16px;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color:  rgb(246, 114, 155)
+}
